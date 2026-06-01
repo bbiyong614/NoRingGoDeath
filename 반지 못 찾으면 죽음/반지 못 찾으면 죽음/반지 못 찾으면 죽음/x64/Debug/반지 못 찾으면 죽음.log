@@ -1,0 +1,8 @@
+﻿  Game.cpp
+  Room.cpp
+  Room.h
+  Rooms.cpp
+  main.cpp
+  코드를 생성하고 있습니다...
+반지 못 찾으면 죽음\x64\Debug\Room.obj : warning LNK4042: 개체가 두 번 이상 지정되었습니다. 나머지는 무시됩니다.
+  반지 못 찾으면 죽음.vcxproj -> C:\Users\82106\OneDrive\바탕 화면\반지 못 찾으면 죽음\반지 못 찾으면 죽음\x64\Debug\반지 못 찾으면 죽음.exe
