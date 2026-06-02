@@ -1,1 +1,1 @@
-# NoRingGoDeath
+# NoRingGoDeath/게임객체프로그래밍/데미우르고스/김혜진,송지예,최예린,황지은
